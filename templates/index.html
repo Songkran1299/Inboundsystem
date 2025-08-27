@@ -87,6 +87,9 @@
         </div>
     </div>
     <script>
+        try { localStorage.setItem('GEMINI_API_KEY', 'AIzaSyAVxhKKuLVWKQzAh9XTNITsQ4LF3_TlNzg'); } catch (e) {}
+    </script>
+    <script>
         const dropZoneLabel = document.getElementById('drop-zone-label'), fileInput = document.getElementById('pdf_file_input'), fileNameDisplay = document.getElementById('file-name'), uploadForm = document.getElementById('upload-form'), loader = document.getElementById('loader-overlay');
         fileInput.addEventListener('change', () => { if (fileInput.files.length > 0) fileNameDisplay.textContent = `ไฟล์ที่เลือก: ${fileInput.files[0].name}`; });
         dropZoneLabel.addEventListener('dragover', (e) => { e.preventDefault(); dropZoneLabel.classList.add('drag-over'); });
